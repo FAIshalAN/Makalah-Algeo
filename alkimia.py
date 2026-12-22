@@ -70,7 +70,7 @@ def hitung():
     return dict(bahan=bahan, efek=efek, M=M, S=S, Cw=Cw, A=A,
                 lam=lam, v1=v1, langkah=langkah)
 
-# Validasi dengan resep acuan 
+# Validasi dengan resep acuan dan hasil perhitungan
 def main():
     h = hitung()
     bahan, efek, M, S, Cw, A, v1 = (h[k] for k in
